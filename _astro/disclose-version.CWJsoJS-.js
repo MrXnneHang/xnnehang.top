@@ -1,0 +1,1 @@
+import{F as e}from"./client.DjPOw7-O.js";e(),typeof window<`u`&&((globalThis.__svelte??={}).v??=new Set).add(`5`);

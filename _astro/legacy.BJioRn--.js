@@ -1,0 +1,1 @@
+import{nt as e}from"./client.DjPOw7-O.js";e();
